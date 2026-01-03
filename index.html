@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planes Hub</title>
+  <meta name="description" content="A simple, fun website about planes." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">✈️</div>
+        <div>
+          <h1>Planes Hub</h1>
+          <p class="tagline">Airliners • Fighters • Cargo • Fun facts</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#types">Types</a>
+        <a href="#how">How planes fly</a>
+        <a href="#spotter">Spotter tips</a>
+        <a href="#gallery">Gallery</a>
+        <a class="btn" href="#quiz">Quick quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Welcome aboard.</h2>
+        <p>
+          This is a small website all about planes — what they are, how they fly, and why they’re awesome.
+          Scroll down for the basics, spotting tips, and a quick quiz.
+        </p>
+        <div class="hero-cards">
+          <div class="card">
+            <h3>Fast fact</h3>
+            <p>Most passenger jets cruise around <strong>35,000 ft</strong> (about 10–11 km up).</p>
+          </div>
+          <div class="card">
+            <h3>Sound</h3>
+            <p>When a plane passes overhead, you hear it a bit later because <strong>sound is slower than the plane’s distance</strong>.</p>
+          </div>
+          <div class="card">
+            <h3>Engines</h3>
+            <p>Big airliners usually use <strong>turbofan</strong> engines (quiet(er), efficient).</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Plane of the day">
+        <h3>Plane of the day</h3>
+        <p class="muted">Pick one you like and set it here later.</p>
+        <div class="plane-tile">
+          <div class="plane-emoji" aria-hidden="true">🛫</div>
+          <div>
+            <div class="plane-name">Boeing 787 Dreamliner</div>
+            <div class="plane-note">Long-haul airliner • Efficient • Quiet cabin</div>
+          </div>
+        </div>
+        <div class="mini">
+          <span class="pill">Airliner</span>
+          <span class="pill">Composite body</span>
+          <span class="pill">Long range</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="types" class="section">
+      <h2>Types of planes</h2>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Airliners</h3>
+          <p>Carry passengers on short, medium, and long routes.</p>
+          <ul>
+            <li>Examples: A320, B737, A350, B787</li>
+            <li>Usually fly 30,000–41,000 ft</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Fighter jets</h3>
+          <p>Fast, agile aircraft designed for defence and combat missions.</p>
+          <ul>
+            <li>Examples: F-16, Eurofighter Typhoon, F-35</li>
+            <li>Can fly supersonic (faster than sound)</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Cargo aircraft</h3>
+          <p>Carry freight — packages, pallets, even cars.</p>
+          <ul>
+            <li>Examples: 747F, 777F, C-130</li>
+            <li>Big doors + strong floors</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>General aviation</h3>
+          <p>Smaller aircraft for training, private flying, and short hops.</p>
+          <ul>
+            <li>Examples: Cessna 172, Piper PA-28</li>
+            <li>Often propeller-powered</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="section">
+      <h2>How do planes fly?</h2>
+      <div class="two-col">
+        <div class="card">
+          <h3>The 4 forces</h3>
+          <p>Flying is a balance of four forces:</p>
+          <ol>
+            <li><strong>Lift</strong> (up)</li>
+            <li><strong>Weight</strong> (down)</li>
+            <li><strong>Thrust</strong> (forward)</li>
+            <li><strong>Drag</strong> (back)</li>
+          </ol>
+          <p class="muted">
+            When lift is bigger than weight, the plane climbs. When thrust is bigger than drag, it speeds up.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>What creates lift?</h3>
+          <p>
+            Wings are shaped so air moves differently above and below them. The wing also pushes air downward,
+            and the air pushes the wing upward (that upward push is lift).
+          </p>
+          <div class="diagram" aria-hidden="true">
+            <div class="arrow up">↑ Lift</div>
+            <div class="wing">Wing</div>
+            <div class="arrow down">↓ Air pushed down</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="spotter" class="section">
+      <h2>Plane-spotter tips</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Find flights</h3>
+          <p>Look up what’s flying overhead and guess the plane type by shape and sound.</p>
+        </article>
+        <article class="card">
+          <h3>What to notice</h3>
+          <ul>
+            <li>Number of engines (2, 3, or 4)</li>
+            <li>Wing shape (straight, swept, delta)</li>
+            <li>Landing gear layout</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Safety</h3>
+          <p>Spot from public places. Don’t enter restricted airport areas.</p>
+        </article>
+        <article class="card">
+          <h3>Photos</h3>
+          <p>Even a phone works great: tap to focus, keep the plane centred, and shoot bursts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Mini gallery</h2>
+      <p class="muted">These are placeholders — you can swap them for real photos later.</p>
+      <div class="gallery">
+        <div class="photo">✈️ Airliner</div>
+        <div class="photo">🛩️ Prop plane</div>
+        <div class="photo">🚁 Helicopter</div>
+        <div class="photo">🛫 Takeoff</div>
+        <div class="photo">🛬 Landing</div>
+        <div class="photo">🛫 Night flight</div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Quick quiz</h2>
+      <div class="card quiz">
+        <p><strong>1)</strong> Which force points upward?</p>
+        <div class="choices">
+          <button data-q="1" data-a="wrong">Drag</button>
+          <button data-q="1" data-a="right">Lift</button>
+          <button data-q="1" data-a="wrong">Weight</button>
+        </div>
+
+        <p><strong>2)</strong> Most big passenger jets use which type of engine?</p>
+        <div class="choices">
+          <button data-q="2" data-a="right">Turbofan</button>
+          <button data-q="2" data-a="wrong">Steam</button>
+          <button data-q="2" data-a="wrong">Rocket</button>
+        </div>
+
+        <p><strong>3)</strong> When lift is bigger than weight, the plane…</p>
+        <div class="choices">
+          <button data-q="3" data-a="wrong">Stops</button>
+          <button data-q="3" data-a="right">Climbs</button>
+          <button data-q="3" data-a="wrong">Sinks</button>
+        </div>
+
+        <div class="result" id="result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made by you ✈️ — edit anything you like in the files.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
